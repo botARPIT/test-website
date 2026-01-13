@@ -52,12 +52,12 @@ export const lineReveal: Variants = {
         }
     },
 };
-// Custom Tactile Spring for "Heavy" feel - No bounce, just confident arrival
+// Custom Fluid Spring for "Silky" feel - Less heavy, more reactive
 export const springTransition = {
     type: "spring",
-    stiffness: 100, // High stiffness = heavy
-    damping: 20,    // High damping = no overshoot
-    mass: 1.2       // Added mass for inertia
+    stiffness: 70,  // Lower stiffness = softer
+    damping: 12,    // Lower damping = subtle organic finish (micro-bounce permissible)
+    mass: 1         // Standard mass
 } as const;
 
 export const hoverInteraction = {

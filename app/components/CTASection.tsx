@@ -26,7 +26,7 @@ export function CTASection() {
           <div className="pt-4">
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center h-14 px-8 rounded-full bg-background text-primary font-medium text-base transition-all hover:bg-background/90 hover:scale-105 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-primary"
+              className="inline-flex items-center justify-center h-14 px-8 rounded-full bg-background text-primary font-medium text-base transition-all hover:bg-background/90 hover:scale-105 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-primary btn-premium"
             >
               Contact Sales
               <ArrowRight className="ml-2 w-5 h-5" />

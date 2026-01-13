@@ -26,57 +26,19 @@ export function SystemArchitecture() {
             </p>
           </div>
 
-          {/* Desktop View - Full Architecture */}
+          {/* Desktop View - High Fidelity Video Asset */}
           <div className="hidden md:flex w-full max-w-3xl h-[280px] border border-border bg-secondary/10 rounded-xl relative overflow-hidden items-center justify-center">
-            
-            <svg width="600" height="200" viewBox="0 0 600 200" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-full max-w-[600px] select-none">
-              <defs>
-                <linearGradient id="flowGradient" x1="0" y1="0" x2="1" y2="0">
-                  <stop offset="0%" stopColor="currentColor" stopOpacity="0.05" />
-                  <stop offset="100%" stopColor="currentColor" stopOpacity="0.8" />
-                </linearGradient>
-                <radialGradient id="nodeGradient" cx="0.5" cy="0.5" r="0.5">
-                  <stop offset="0%" stopColor="var(--background)" stopOpacity="0.8" />
-                  <stop offset="100%" stopColor="var(--secondary)" stopOpacity="0.2" />
-                </radialGradient>
-                <filter id="coreGlow" x="-50%" y="-50%" width="200%" height="200%">
-                  <feGaussianBlur stdDeviation="4" result="coloredBlur" />
-                  <feMerge>
-                    <feMergeNode in="coloredBlur" />
-                    <feMergeNode in="SourceGraphic" />
-                  </feMerge>
-                </filter>
-              </defs>
-              
-              {/* Inputs */}
-              <g className="text-muted-foreground">
-                <circle cx="50" cy="50" r="3" fill="currentColor" fillOpacity="0.3" />
-                <circle cx="50" cy="100" r="3" fill="currentColor" fillOpacity="0.3" />
-                <circle cx="50" cy="150" r="3" fill="currentColor" fillOpacity="0.3" />
-                <circle cx="50" cy="50" r="6" stroke="currentColor" strokeOpacity="0.1" strokeWidth="1" />
-                <circle cx="50" cy="100" r="6" stroke="currentColor" strokeOpacity="0.1" strokeWidth="1" />
-                <circle cx="50" cy="150" r="6" stroke="currentColor" strokeOpacity="0.1" strokeWidth="1" />
-              </g>
-
-              {/* Paths */}
-              <motion.path d="M60 50 C 140 50, 160 100, 260 100" stroke="url(#flowGradient)" strokeWidth="1.5" className="text-primary" fill="none" initial={{ pathLength: 0, opacity: 0 }} whileInView={{ pathLength: 1, opacity: 1 }} viewport={{ once: true }} transition={{ duration: 0.8, ease: "easeOut" }} />
-              <motion.path d="M60 100 C 140 100, 160 100, 260 100" stroke="url(#flowGradient)" strokeWidth="1.5" className="text-primary" fill="none" initial={{ pathLength: 0, opacity: 0 }} whileInView={{ pathLength: 1, opacity: 1 }} viewport={{ once: true }} transition={{ duration: 0.8, ease: "easeOut", delay: 0.1 }} />
-              <motion.path d="M60 150 C 140 150, 160 100, 260 100" stroke="url(#flowGradient)" strokeWidth="1.5" className="text-primary" fill="none" initial={{ pathLength: 0, opacity: 0 }} whileInView={{ pathLength: 1, opacity: 1 }} viewport={{ once: true }} transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }} />
-
-              {/* Core */}
-              <g className="text-primary">
-                 <motion.circle cx="280" cy="100" r="24" fill="url(#nodeGradient)" stroke="currentColor" strokeOpacity="0.2" strokeWidth="1" initial={{ scale: 0.8, opacity: 0 }} whileInView={{ scale: 1, opacity: 1 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: 0.4 }} />
-                 <motion.circle cx="280" cy="100" r="16" stroke="currentColor" strokeWidth="1.5" strokeOpacity="0.8" fill="none" initial={{ scale: 0.9, opacity: 0, rotate: -45 }} whileInView={{ scale: 1, opacity: 1, rotate: 0 }} viewport={{ once: true }} transition={{ duration: 0.6, delay: 0.5 }} />
-                 <motion.circle cx="280" cy="100" r="6" fill="currentColor" filter="url(#coreGlow)" initial={{ opacity: 0, scale: 0 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }} transition={{ duration: 0.4, delay: 0.7 }} />
-              </g>
-
-              {/* Output */}
-              <motion.path d="M304 100 L 500 100" stroke="currentColor" strokeWidth="2" className="text-primary" strokeOpacity="0.9" initial={{ pathLength: 0 }} whileInView={{ pathLength: 1 }} viewport={{ once: true }} transition={{ duration: 0.6, ease: "easeOut", delay: 0.8 }} />
-              <motion.g initial={{ opacity: 0, x: -5 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.4, delay: 1.2 }}>
-                <rect x="500" y="82" width="36" height="36" rx="6" fill="var(--background)" stroke="currentColor" strokeWidth="1" strokeOpacity="0.3" className="text-primary" />
-                <path d="M510 100 L 516 106 L 526 94" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="text-primary" />
-              </motion.g>
-            </svg>
+            <video
+              src="/Fintech_Video_Refinement_Request.mp4"
+              autoPlay
+              muted
+              loop
+              playsInline
+              className="object-cover w-full h-full opacity-90 grayscale-[20%] contrast-125"
+              aria-label="System architecture data flow visualization"
+            />
+            {/* Fallback Overlay / Vignette */}
+            <div className="absolute inset-0 bg-gradient-to-t from-background/20 to-transparent pointer-events-none" />
           </div>
 
           {/* Mobile View - Touch/Scroll Step-wise Progression */}

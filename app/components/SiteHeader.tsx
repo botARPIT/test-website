@@ -57,7 +57,7 @@ export function SiteHeader() {
           </Link>
           <Link
             href="/contact"
-            className="h-9 px-4 rounded-full bg-primary text-primary-foreground text-sm font-medium flex items-center justify-center transition-colors hover:bg-primary/90"
+            className="h-9 px-4 rounded-full bg-primary text-primary-foreground text-sm font-medium flex items-center justify-center transition-colors hover:bg-primary/90 btn-premium"
           >
             Contact Sales
           </Link>

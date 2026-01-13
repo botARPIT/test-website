@@ -44,7 +44,7 @@ export function Hero() {
             <div className="flex-shrink-0">
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center h-14 px-8 rounded-full bg-primary text-primary-foreground font-medium text-base transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50"
+                className="inline-flex items-center justify-center h-14 px-8 rounded-full bg-primary text-primary-foreground font-medium text-base transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 btn-premium"
                 aria-label="Get started with our sales team"
               >
                 Contact Sales
